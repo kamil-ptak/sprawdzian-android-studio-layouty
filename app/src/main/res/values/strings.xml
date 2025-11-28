@@ -1,4 +1,8 @@
 <resources>
     <string name="app_name">sprawdzian</string>
     <string name="niesamowity_zielony_obraz">Niesamowity Zielony Obraz</string>
+    <string name="numer">Numer</string>
+    <string name="_18">18</string>
+    <string name="drugi_termin_28_11_2025_r">Drugi termin 28.11.2025 r.</string>
+    <string name="kamil_ptak">Kamil Ptak</string>
 </resources>
